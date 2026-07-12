@@ -1,0 +1,115 @@
+.signup-page{
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.addUser{
+    color: white;
+
+    background-color: transparent;
+    border: 1px solid white;
+ 
+
+    width: 90%;
+    max-width: 350px;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+
+.addUser h3{
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.inputGroup{
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+.addUser .inputGroup input{
+    width: 100%;
+
+    height: 45px;
+
+    padding: 0 15px;
+
+    background-color: transparent;
+
+    border: 1px solid white;
+
+    border-radius: 25px;
+
+    color: white;
+
+    box-sizing: border-box;
+}
+
+.addUser .inputGroup input::placeholder{
+    color: white;
+}
+
+input:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+#dropdown-button{
+    width: 100%;
+
+    height: 45px;
+
+    border-radius: 25px;
+
+    background: transparent;
+
+    border: 1px solid white;
+
+    text-align: left;
+
+    padding-left: 15px;
+}
+
+.inputGroup Button{
+    width: 120px;
+
+    border-radius: 60px;
+
+    align-self: center;
+}
+
+.login{
+    margin-top: 25px;
+}
+
+.login p{
+    color: white;
+    margin: 0;
+}
+
+.login-button{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.login-button:hover{
+    text-decoration: underline;
+}
+
+

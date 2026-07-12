@@ -1,0 +1,94 @@
+.login-page{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.checkUser{
+    color: white;
+
+    background-color: transparent;
+    border: 1px solid white;
+
+    width: 90%;
+    max-width: 350px;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+.checkUser h3{
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.inputGroup{
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+.checkUser .inputGroup input{
+    width: 100%;
+
+    height: 45px;
+
+    padding: 0 15px;
+
+    background-color: transparent;
+
+    border: 1px solid white;
+
+    border-radius: 25px;
+
+    color: white;
+
+    box-sizing: border-box;
+}
+
+.checkUser .inputGroup input::placeholder{
+    color: white;
+}
+
+input:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.inputGroup Button{
+    width: 120px;
+
+    border-radius: 60px;
+
+    align-self: center;
+}
+
+.signup{
+    margin-top: 25px;
+}
+
+.signup p{
+    color: white;
+    margin: 0;
+}
+
+.signup-button{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.signup-button:hover{
+    text-decoration: underline;
+}
+
