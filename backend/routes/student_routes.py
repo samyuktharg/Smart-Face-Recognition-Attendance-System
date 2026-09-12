@@ -54,7 +54,7 @@ def search_attendance(
             detail="Access denied"
         )
 
-    query = db.query(Attendance).filter(Attendance.student_name ==current_user["uername"])
+    query = db.query(Attendance).filter(Attendance.student_name ==current_user["username"])
 
     if course_name:
 
